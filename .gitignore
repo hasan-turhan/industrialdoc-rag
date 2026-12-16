@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Development caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Raw and rejected source documents
+data/raw/
+data/rejected/
+*.pdf
+*.[pP][dD][fF]
+
+# Generated logs
+logs/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+[project]
+name = "industrialdoc-rag"
+version = "0.1.0"
+description = "Controlled retrieval and grounded question answering over Safety Data Sheets"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas",
+    "pydantic",
+    # Keep Day 1 free of the layout and inference stack bundled with 2.x.
+    "pymupdf<2",
+    "pyyaml",
+    "requests",
+    "tqdm",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
